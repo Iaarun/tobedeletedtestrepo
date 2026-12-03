@@ -1,2 +1,7 @@
 adding test 1 fiile for the demo
+<<<<<<< Updated upstream
 new data added here in test1 file
+
+=======
+>>>>>>> Stashed changes
+adding some test data for stash
